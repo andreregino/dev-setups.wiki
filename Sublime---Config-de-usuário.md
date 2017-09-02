@@ -1,3 +1,4 @@
+```json
 {
 "Seti_alt_tree_row": true,
 "Seti_bold_heading": false,
@@ -25,3 +26,4 @@
 "theme": "Seti_orig.sublime-theme",
 "word_wrap": true
 }
+```
