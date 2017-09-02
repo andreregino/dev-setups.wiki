@@ -1,0 +1,1 @@
+Página inicial da wiki. Para mais informações de como a mesma funciona e quais itens serão inseridos nela, verifique o README deste projeto.
